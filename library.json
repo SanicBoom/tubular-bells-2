@@ -1,0 +1,30 @@
+{
+  "name": "tubular-bells-2",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "hit_a4_v2_1": "TB_hit_A4_v2_1.wav",
+    "hit_a4_v4_1": "TB_hit_A4_v4_1.wav",
+    "hit_b4_v2_1": "TB_hit_B4_v2_1.wav",
+    "hit_b4_v4_1": "TB_hit_B4_v4_1.wav",
+    "hit_c4_v2_1": "TB_hit_C4_v2_1.wav",
+    "hit_c4_v4_1": "TB_hit_C4_v4_1.wav",
+    "hit_c5_v2_1": "TB_hit_C5_v2_1.wav",
+    "hit_c5_v4_1": "TB_hit_C5_v4_1.wav",
+    "hit_d4_v2_1": "TB_hit_D4_v2_1.wav",
+    "hit_d4_v4_2": "TB_hit_D4_v4_2.wav",
+    "hit_d5_v2_2": "TB_hit_D5_v2_2.wav",
+    "hit_d5_v4_1": "TB_hit_D5_v4_1.wav",
+    "hit_e4_v2_1": "TB_hit_E4_v2_1.wav",
+    "hit_e4_v4_1": "TB_hit_E4_v4_1.wav",
+    "hit_e5_v2_1": "TB_hit_E5_v2_1.wav",
+    "hit_e5_v4_2": "TB_hit_E5_v4_2.wav",
+    "hit_f4_v2_2": "TB_hit_F4_v2_2.wav",
+    "hit_f4_v4_1": "TB_hit_F4_v4_1.wav",
+    "hit_f5_v2_2": "TB_hit_F5_v2_2.wav",
+    "hit_f5_v4_1": "TB_hit_F5_v4_1.wav",
+    "hit_g4_v2_1": "TB_hit_G4_v2_1.wav",
+    "hit_g4_v4_1": "TB_hit_G4_v4_1.wav"
+  }
+}
